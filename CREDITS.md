@@ -1,0 +1,1 @@
+Page boundaries and verse counts extracted and reformatted from Quran Metadata v1.0. Copyright (C) 2008–2009 Tanzil.info. Source: https://tanzil.net/docs/quran_metadata . Metadata license: Creative Commons Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ .
